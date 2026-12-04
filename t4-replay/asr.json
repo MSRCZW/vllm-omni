@@ -1,0 +1,7 @@
+{
+  "model": "openai/whisper-base.en",
+  "revision": "911407f4214e0e1d82085af863093ec0b66f9cd6",
+  "input": "This audio is being streamed from the server in real time.",
+  "transcript": "This audio is being streamed from the server in real time.",
+  "match_after_normalization": true
+}

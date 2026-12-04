@@ -1,0 +1,4 @@
+Omni commit: f94dce606566fa91c6ad237e2c48b515212a2813
+HF revision: 7936080b41163874f38610f46f438e2c0757f9fd
+Container: /voxcpm2-phase2 running vllm/vllm-openai-rocm:v0.34.0@sha256:3cb773d23f063afa86291ef75773cdd486154ddea94c213300f4ed7cc42b7af1
+Deploy profile: bundled VoxCPM2 default

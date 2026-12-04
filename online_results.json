@@ -1,0 +1,57 @@
+{
+  "command": [
+    "vllm",
+    "serve",
+    "openbmb/VoxCPM2",
+    "--omni",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "35903",
+    "--served-model-name",
+    "voxcpm2"
+  ],
+  "requests": {
+    "t1_curl": {
+      "text": "The weather is nice today, perfect for a walk in the park.",
+      "file": "t1_curl.wav",
+      "elapsed_s": 6.4976983969991124,
+      "duration_s": 4.48,
+      "first_body_s": 6.496741581999231,
+      "body_reads": 8,
+      "bytes": 430124
+    },
+    "t2_client": {
+      "text": "Good morning everyone. Today we are testing clear and natural speech synthesis on a single server.",
+      "file": "t2_client.wav",
+      "elapsed_s": 1.3153687160001937,
+      "duration_s": 5.76,
+      "bytes": 553004
+    },
+    "t3_cloned": {
+      "text": "The last train leaves the station at nine, so please arrive a few minutes early.",
+      "file": "t3_cloned.wav",
+      "elapsed_s": 3.1694656489999034,
+      "duration_s": 5.12,
+      "bytes": 491564
+    },
+    "t4_stream": {
+      "text": "This audio is being streamed from the server in real time.",
+      "file": "t4_stream.pcm",
+      "elapsed_s": 0.5626238410004589,
+      "duration_s": 3.04,
+      "first_body_s": 0.12515851100033615,
+      "body_reads": 7,
+      "bytes": 291840
+    },
+    "t5_zh": {
+      "text": "\u4f60\u597d\uff0c\u8fd9\u662f\u8bed\u97f3\u5408\u6210\u6d4b\u8bd5\u3002\u4eca\u5929\u5929\u6c14\u5f88\u597d\uff0c\u9002\u5408\u51fa\u53bb\u6563\u6b65\u3002",
+      "file": "t5_zh.wav",
+      "elapsed_s": 1.2662807650003742,
+      "duration_s": 5.76,
+      "bytes": 553004
+    }
+  },
+  "startup_s": 53.44965230999969,
+  "models_ready_s": 53.455895285000224
+}

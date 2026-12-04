@@ -1,0 +1,94 @@
+{
+  "zero_shot": {
+    "text": "Hello, this is VoxCPM2 native AR synthesis running on vLLM-Omni and one AMD MI300X.",
+    "requests": [
+      {
+        "mode": "zero_shot",
+        "request": 1,
+        "duration_s": 7.2,
+        "infer_s": 16.560130896999908,
+        "rtf": 2.300018180138876,
+        "file": "offline_zero_shot_01.wav"
+      },
+      {
+        "mode": "zero_shot",
+        "request": 2,
+        "duration_s": 7.68,
+        "infer_s": 6.923715062000156,
+        "rtf": 0.901525398697937,
+        "file": "offline_zero_shot_02.wav"
+      },
+      {
+        "mode": "zero_shot",
+        "request": 3,
+        "duration_s": 7.68,
+        "infer_s": 1.422506011999758,
+        "rtf": 0.18522213697913514,
+        "file": "offline_zero_shot_03.wav"
+      },
+      {
+        "mode": "zero_shot",
+        "request": 4,
+        "duration_s": 7.68,
+        "infer_s": 1.4126055060005456,
+        "rtf": 0.18393300859382106,
+        "file": "offline_zero_shot_04.wav"
+      },
+      {
+        "mode": "zero_shot",
+        "request": 5,
+        "duration_s": 7.68,
+        "infer_s": 1.403179863999867,
+        "rtf": 0.18270571145831602,
+        "file": "offline_zero_shot_05.wav"
+      }
+    ],
+    "steady_rtf_3_to_5": 0.18395361901042406
+  },
+  "voice_cloning": {
+    "text": "Here is a different sentence delivered in the reference voice on one AMD Instinct MI300X.",
+    "requests": [
+      {
+        "mode": "voice_cloning",
+        "request": 1,
+        "duration_s": 4.96,
+        "infer_s": 2.0296770350005318,
+        "rtf": 0.409209079637204,
+        "file": "offline_voice_cloning_01.wav"
+      },
+      {
+        "mode": "voice_cloning",
+        "request": 2,
+        "duration_s": 5.12,
+        "infer_s": 1.6789459159999751,
+        "rtf": 0.32791912421874514,
+        "file": "offline_voice_cloning_02.wav"
+      },
+      {
+        "mode": "voice_cloning",
+        "request": 3,
+        "duration_s": 4.96,
+        "infer_s": 0.9375531460000275,
+        "rtf": 0.18902281169355392,
+        "file": "offline_voice_cloning_03.wav"
+      },
+      {
+        "mode": "voice_cloning",
+        "request": 4,
+        "duration_s": 5.12,
+        "infer_s": 0.9802837130000626,
+        "rtf": 0.19146166269532472,
+        "file": "offline_voice_cloning_04.wav"
+      },
+      {
+        "mode": "voice_cloning",
+        "request": 5,
+        "duration_s": 5.12,
+        "infer_s": 0.9758986340002593,
+        "rtf": 0.19060520195317565,
+        "file": "offline_voice_cloning_05.wav"
+      }
+    ],
+    "steady_rtf_3_to_5": 0.19036322544735143
+  }
+}

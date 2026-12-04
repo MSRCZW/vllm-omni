@@ -1,0 +1,34 @@
+{
+  "purpose": "Supplemental T4 HTTP chunk trace. Separately measured from the original Phase 4 run.",
+  "scope": {
+    "warmup": "One identical T4 request before one measured capture",
+    "server_startup_s": 215.22195791499996,
+    "warmup_result": {
+      "text": "This audio is being streamed from the server in real time.",
+      "file": "warmup_t4.pcm",
+      "elapsed_s": 31.649037461000034,
+      "duration_s": 3.04,
+      "first_body_s": 31.209417528000017,
+      "body_reads": 7,
+      "bytes": 291840
+    }
+  },
+  "gpu": "AMD Instinct MI300X VF",
+  "gpu_arch": "gfx942:sramecc+:xnack-",
+  "visible_vram_gib": 191.6875,
+  "gpu_count": 1,
+  "deployment": "Bundled VoxCPM2 BF16 profile, single device and sequential requests",
+  "base_image": "vllm/vllm-openai-rocm:v0.34.0@sha256:3cb773d23f063afa86291ef75773cdd486154ddea94c213300f4ed7cc42b7af1",
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.13.0+rocm10.0.0",
+    "vllm": "0.34.0+rocm100",
+    "vllm-omni": "0.34.0rc2.dev454+gf94dce606.rocm",
+    "transformers": "5.22.0",
+    "voxcpm": "2.0.3"
+  },
+  "hip_version": "7.15.26333",
+  "runtime_commit": "f94dce606566fa91c6ad237e2c48b515212a2813",
+  "model": "openbmb/VoxCPM2",
+  "checkpoint_revision": "7936080b41163874f38610f46f438e2c0757f9fd"
+}

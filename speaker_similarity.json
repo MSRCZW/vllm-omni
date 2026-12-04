@@ -1,0 +1,15 @@
+{
+  "embedding_model": "microsoft/wavlm-base-plus-sv",
+  "revision": "feb593a6c23c1cc3d9510425c29b0a14d2b07b1e",
+  "offline_reference": "offline_oneshot/output.wav",
+  "offline_clone_cosine_each": [
+    0.9712115526199341,
+    0.9659709334373474,
+    0.9667098522186279,
+    0.9634631872177124,
+    0.9634198546409607
+  ],
+  "offline_clone_cosine_mean": 0.9661550760269165,
+  "online_reference": "t2_client.wav",
+  "online_clone_cosine": 0.9780417680740356
+}

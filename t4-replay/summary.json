@@ -1,0 +1,19 @@
+{
+  "transport": "HTTP/1.1 chunked",
+  "encoding": "s16le",
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "chunk_count": 7,
+  "bytes": 291840,
+  "audio_duration_s": 3.04,
+  "first_pcm_byte_s": 0.13063068299993574,
+  "request_total_s": 0.5441087020000168,
+  "rtf": 0.17898312565790025,
+  "timer": "Client perf_counter, relative to curl launch",
+  "continuity": {
+    "max_underrun_s": 0.0,
+    "underrun_event_count": 0,
+    "is_continuous": true
+  },
+  "continuity_threshold_s": 0.1
+}

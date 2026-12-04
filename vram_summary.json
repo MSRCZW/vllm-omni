@@ -1,0 +1,29 @@
+{
+  "source": "rocm-smi --showmeminfo vram --csv, card0, whole device",
+  "interval_target_s": 1,
+  "median_interval_s": 1.0,
+  "max_interval_s": 1.001,
+  "sample_count": 201,
+  "total_gib": 191.6875,
+  "peak_gib": 14.089462280273438,
+  "peak_stage": "offline_repeated",
+  "peak_at": "2026-12-04T08:57:20.638+00:00",
+  "stages": {
+    "idle": {
+      "samples": 1,
+      "peak_gib": 0.27910614013671875
+    },
+    "offline_oneshot": {
+      "samples": 55,
+      "peak_gib": 13.773822784423828
+    },
+    "offline_repeated": {
+      "samples": 75,
+      "peak_gib": 14.089462280273438
+    },
+    "online": {
+      "samples": 70,
+      "peak_gib": 14.000003814697266
+    }
+  }
+}

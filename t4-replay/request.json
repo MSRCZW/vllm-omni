@@ -1,0 +1,8 @@
+{
+  "model": "voxcpm2",
+  "input": "This audio is being streamed from the server in real time.",
+  "voice": "default",
+  "stream": true,
+  "stream_format": "audio",
+  "response_format": "pcm"
+}
